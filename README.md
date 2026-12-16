@@ -8,11 +8,10 @@
 - B.Sc. student in Computer Science at The Open University
 
 
-
 ## Technologies & Tools I Work With 🔧
 - **Languages:**
-  ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white) ![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white)
-
+  ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white) ![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=dotnet&logoColor=white)
+  
 ## Projects
 - **Assembler in C** – Built an assembler from scratch in C as a personal project.
 
